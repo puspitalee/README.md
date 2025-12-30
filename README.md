@@ -1,26 +1,11 @@
-🎩 HandsMen Threads: Elevating Salesforce Automation
-Solusi CRM Modern untuk Revolusi Industri Fashion Pria
+Sistem CRM Salesforce yang dirancang untuk mengotomatisasi operasional bisnis dan manajemen loyalitas pelanggan pada brand fashion HandsMen Threads.
 
-📖 Deskripsi Project
-HandsMen Threads adalah sebuah inovasi sistem manajemen data berbasis Salesforce yang dirancang untuk merevolusi operasional bisnis dan mempererat hubungan dengan pelanggan. Project ini fokus pada pembangunan model data yang kokoh serta otomatisasi proses bisnis yang menjamin integritas data langsung dari antarmuka pengguna (UI).
+🚀 Fitur Utama Dynamic 
+1. Loyalty Program: Update status pelanggan otomatis (Gold/Silver/Bronze) via Scheduled Flow setiap pukul 02:00 AM.
+2. Automated Communication: Konfirmasi pesanan instan dan notifikasi stok rendah (<5 unit) via email otomatis.
+3. Bulk Inventory Processing: Pemrosesan pesanan massal dan sinkronisasi finansial harian setiap tengah malam menggunakan Apex Batch.
+4. Robust Data Model: Arsitektur objek kustom (HandsMen_Customer__c, HandsMen_Order__c) untuk integritas data yang tinggi.
 
-🚀 Fitur Unggulan & Otomatisasi
-Project ini mengintegrasikan berbagai alur kerja cerdas untuk efisiensi maksimal:
-
-Dynamic Loyalty Program: Status loyalitas pelanggan (Gold, Silver, Bronze) diperbarui secara otomatis berdasarkan riwayat pembelian menggunakan Scheduled Flow setiap pukul 02:00 AM.
-
-Automated Order Confirmations: Pengiriman email konfirmasi otomatis segera setelah pesanan divalidasi untuk meningkatkan engagement pelanggan.
-
-Proactive Stock Alerts: Notifikasi email otomatis kepada tim gudang jika stok unit berada di bawah 5, mencegah terjadinya stockout.
-
-Scheduled Bulk Order Updates: Pemrosesan pesanan massal setiap tengah malam untuk sinkronisasi catatan finansial dan penyesuaian inventaris secara akurat.
-
-🛠️ Arsitektur Teknis
-Custom Data Model: Implementasi objek khusus seperti HandsMen_Customer__c dan HandsMen_Order__c untuk struktur data yang terpersonalisasi.
-
-Apex Logic: Penggunaan Apex Classes seperti InventoryBatchJob dan OrderTriggerHandler untuk menangani logika bisnis yang kompleks.
-
-Data Integrity: Validasi sistem pada level UI untuk memastikan akurasi data yang krusial bagi pengambilan keputusan bisnis.
-
-📂 Struktur Repositori
-Semua komponen metadata Salesforce tersimpan dalam folder: force-app/main/default/
+🛠️ Tech Stack 
+1. Salesforce Platform: Flow Builder, Apex Classes, Triggers, & Email Templates.
+2. Metadata: Custom Objects, Translations, & Validations.
